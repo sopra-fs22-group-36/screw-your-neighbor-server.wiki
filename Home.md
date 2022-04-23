@@ -6,7 +6,7 @@ Was geben wir für M3 ab?
     - [ ] Styling
     - [ ] Videochat hinzufügen?
 - [ ] Game
-    - [ ] Vor jedem Match announcing erzwingen (beat)
+    - [ ] Vor jedem Match announcing erzwingen (Beat)
     - [ ] Announce der anderen Anzeigen, Reihenfolge ist wichtig, nach dem setzen kann man nicht mehr ändern (Beat)
     - [ ] Karten schön machen
         - [ ] Karten Bilder (Beat)
