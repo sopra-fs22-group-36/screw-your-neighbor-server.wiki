@@ -9,7 +9,7 @@ Was geben wir für M3 ab?
     - [ ] Vor jedem Match announcing erzwingen (Beat)
     - [ ] Announce der anderen Anzeigen, Reihenfolge ist wichtig, nach dem setzen kann man nicht mehr ändern (Beat)
     - [ ] Karten schön machen
-        - [ ] Karten Bilder (Beat)
+        - [x] Karten Bilder (Beat)
         - [ ] Eigener Hand
         - [ ] Karten in der Mitte: Evtl wissen, wer welche Karte gespielt hat
         - [ ] Animation (Carmen)
