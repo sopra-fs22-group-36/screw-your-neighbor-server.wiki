@@ -14,7 +14,7 @@ Was geben wir für M3 ab?
         - [ ] Karten in der Mitte: Evtl wissen, wer welche Karte gespielt hat
         - [ ] Animation (Carmen)
         - [ ] Hände anderer spieler darstellen
-        - [ ] Reihenfolge beim karten spielen forcieren (Moris)
+        - [x] Reihenfolge beim karten spielen forcieren (Moris)
         - [ ] Ende des spiels
         - [ ] hamburger menu oben links (Carmen)
 - [ ] Backend:
